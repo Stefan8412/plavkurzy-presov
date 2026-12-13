@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { connection } from "next/server";
 
 import SectionHeading from "@/components/ui/SectionHeading";
 import Section from "@/components/ui/Section";
@@ -55,9 +56,19 @@ const steps = [
   },
 ];
 
-export default function Home() {
+export default async function Home() {
+  await connection();
+  const showChristmasInvitation = new Date() < new Date("2026-12-19T16:00:00+01:00");
+
   return (
     <main>
+      {showChristmasInvitation && (
+        <div className="bg-[#071b55] px-6 py-3 text-center text-sm text-white sm:text-base">
+          <Link href="/vianocny-vecierok" className="font-semibold underline-offset-4 hover:underline focus-visible:underline">
+            <span aria-hidden="true">🎄 </span>Vianočný večierok FEDDY 2026 · 19. decembra <span aria-hidden="true">→</span>
+          </Link>
+        </div>
+      )}
       {/* Hero */}
       <section className="overflow-hidden bg-[#eefaff]">
         <div className="mx-auto grid min-h-[680px] max-w-7xl items-center gap-14 px-6 py-16 lg:grid-cols-2 lg:py-20">
