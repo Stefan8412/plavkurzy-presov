@@ -105,17 +105,6 @@ export default function ChristmasPartyPage() {
           <ChristmasRegistrationForm />
         </section>
       </div>
-
-      <section className="bg-sky-50 px-6 py-12 text-center">
-        <h2 className="text-3xl font-bold tracking-tight">
-          <span aria-hidden="true">💙 </span>Tešíme sa na spoločné Vianoce!
-        </h2>
-        <p className="mt-4 leading-7 text-slate-700">
-          Ďakujeme, že ste súčasťou FEDDY.
-          <br />
-          Tešíme sa na všetkých našich malých plavcov! 🏊‍♀️🎄
-        </p>
-      </section>
     </main>
   );
 }

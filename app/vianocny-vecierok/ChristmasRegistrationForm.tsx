@@ -16,9 +16,17 @@ export default function ChristmasRegistrationForm() {
   return (
     <div className="mt-7">
       {state.success ? (
-        <p role="status" className="rounded-2xl bg-sky-50 p-5 font-semibold text-[#071b55]">
-          {state.message}
-        </p>
+        <div role="status" className="rounded-2xl bg-sky-50 p-5 text-[#071b55]">
+          <p className="font-semibold">{state.message}</p>
+          <h3 className="mt-4 text-xl font-bold">
+            <span aria-hidden="true">💙 </span>Tešíme sa na spoločné Vianoce!
+          </h3>
+          <p className="mt-2 leading-7">
+            Ďakujeme, že ste súčasťou FEDDY.
+            <br />
+            Tešíme sa na všetkých našich malých plavcov! <span aria-hidden="true">🏊‍♀️🎄</span>
+          </p>
+        </div>
       ) : (
         <form
           action={submit}

@@ -71,7 +71,7 @@ export async function registerForChristmasParty(
       return failure;
     }
 
-    return { success: true, message: "Ďakujeme, prihlášku sme prijali. Tešíme sa na vás!" };
+    return { success: true, message: "Prihlášku sme prijali." };
   } catch {
     console.error("Christmas registration email failed");
     return failure;
