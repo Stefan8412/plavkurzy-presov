@@ -1,4 +1,5 @@
 import Link from "next/link";
+import ParentReviews from "@/components/ParentReviews";
 import { connection } from "next/server";
 
 import SectionHeading from "@/components/ui/SectionHeading";
@@ -279,6 +280,8 @@ export default async function Home() {
           </div>
         </div>
       </section>
+
+      <ParentReviews />
 
       {/* CTA */}
       <section className="px-6 pb-24">
