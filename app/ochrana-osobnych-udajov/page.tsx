@@ -292,9 +292,30 @@ export default function PrivacyPolicyPage() {
             </p>
           </section>
 
+          <section id="meranie-navstevnosti" className="scroll-mt-28">
+            <h2 className="text-2xl font-bold text-[#071b55]">
+              12. Meranie návštevnosti
+            </h2>
+            <p className="mt-4 leading-7">
+              S vaším súhlasom používame Google Analytics 4 na meranie
+              návštevnosti verejných stránok. Google Analytics používa súbory
+              cookie na rozlíšenie návštev a pomáha nám zistiť, ktoré stránky sa
+              využívajú. Údaje z prihlášok a kontaktného formulára na meranie
+              nepoužívame.
+            </p>
+            <p className="mt-4 leading-7">
+              Svoju voľbu môžete kedykoľvek zmeniť cez položku
+              „Nastavenia merania“ v pätičke webu. Viac informácií nájdete
+              v dokumente{" "}
+              <a href="https://policies.google.com/technologies/partner-sites?hl=sk" className="font-medium text-sky-800 underline">
+                Ako Google používa údaje z webov, ktoré využívajú jeho služby
+              </a>.
+            </p>
+          </section>
+
           <section>
             <h2 className="text-2xl font-bold text-[#071b55]">
-              12. Zmeny týchto informácií
+              13. Zmeny týchto informácií
             </h2>
 
             <p className="mt-4 leading-7">
@@ -305,7 +326,7 @@ export default function PrivacyPolicyPage() {
             </p>
 
             <p className="mt-4 text-sm text-slate-500">
-              Posledná aktualizácia: september 2026
+              Posledná aktualizácia: december 2026
             </p>
           </section>
 

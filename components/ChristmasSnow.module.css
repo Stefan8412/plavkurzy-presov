@@ -1,0 +1,42 @@
+.snow {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  color: var(--christmas-snow-color, #0284c7);
+}
+
+.flake {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  line-height: 1;
+  opacity: 0;
+  animation: fall linear;
+}
+
+.flake:nth-child(even) {
+  --snow-drift: -18px;
+}
+
+@keyframes fall {
+  0% {
+    transform: translate(-8px, -1.5rem);
+    opacity: 0;
+  }
+
+  12%, 82% {
+    opacity: 0.55;
+  }
+
+  100% {
+    transform: translate(var(--snow-drift, 18px), 100%);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .snow {
+    display: none;
+  }
+}

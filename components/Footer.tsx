@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import AnalyticsConsent from "./AnalyticsConsent";
 
 const navigation = [
   { label: "Kurzy", href: "/kurzy" },
@@ -231,6 +232,7 @@ export default function Footer() {
             >
               Ochrana osobných údajov
             </Link>
+            <AnalyticsConsent />
 
             <Link
               href="/obchodne-podmienky"

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import ChristmasSnow from "@/components/ChristmasSnow";
 import ChristmasRegistrationForm from "./ChristmasRegistrationForm";
 
 export const metadata: Metadata = {
@@ -25,8 +26,9 @@ const videoUrl = "/videos/vianocny-vecierok-feddy-2026.mp4";
 export default function ChristmasPartyPage() {
   return (
     <main className="text-[#071b55]">
-      <section className="bg-gradient-to-br from-sky-50 via-white to-blue-100">
-        <div className="mx-auto max-w-6xl px-6 py-14 sm:py-20">
+      <section className="relative isolate overflow-hidden bg-gradient-to-br from-sky-50 via-white to-blue-100">
+        <ChristmasSnow />
+        <div className="relative mx-auto max-w-6xl px-6 py-14 sm:py-20">
           <div className="max-w-3xl">
             <h1 className="text-4xl font-extrabold tracking-tight sm:text-6xl">
               <span aria-hidden="true">🎄 </span>Vianočný večierok FEDDY 2026

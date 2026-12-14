@@ -1,4 +1,5 @@
 import Link from "next/link";
+import ChristmasSnow from "@/components/ChristmasSnow";
 import ParentReviews from "@/components/ParentReviews";
 import { connection } from "next/server";
 
@@ -64,8 +65,9 @@ export default async function Home() {
   return (
     <main>
       {showChristmasInvitation && (
-        <div className="bg-[#071b55] px-6 py-3 text-center text-sm text-white sm:text-base">
-          <Link href="/vianocny-vecierok" className="font-semibold underline-offset-4 hover:underline focus-visible:underline">
+        <div className="relative isolate overflow-hidden bg-[#071b55] px-6 py-3 text-center text-sm text-white [--christmas-snow-color:#bae6fd] sm:text-base">
+          <ChristmasSnow />
+          <Link href="/vianocny-vecierok" className="relative font-semibold underline-offset-4 hover:underline focus-visible:underline">
             <span aria-hidden="true">🎄 </span>Vianočný večierok FEDDY 2026 · 19. decembra <span aria-hidden="true">→</span>
           </Link>
         </div>
